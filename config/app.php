@@ -8,7 +8,7 @@ return [
     "timezone" => "UTC",
     "locale" => "en",
     "fallback_locale" => "en",
-    "key" => env("APP_KEY", "base64:ZGVtb25zdHJhdGlvbi1vbmx5LWFwcGtleS1ub3QtYS1zZWNyZXQ="),
+    "key" => env("APP_KEY"),
     "cipher" => "AES-256-CBC",
     "previous_keys" => [],
     "maintenance" => ["driver" => "file"],
